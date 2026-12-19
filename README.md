@@ -2,13 +2,23 @@
 
 # 🔫 我一枪不开 · `l1hang`
 
-**写点好玩、丝滑又带点浪漫的前端与 3D 交互作品**
+**资深前端出身 · 专注 AI 应用全栈落地、Generative UI 与企业级规范化工程交付**
 
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+<sub>从复杂前端架构向 NestJS + FastAPI + RAG + MCP 全栈闭环演进；坚持契约先行（Spec-Driven）与自动化 QA 门禁，偶尔也写点丝滑浪漫的 3D 交互。</sub>
+
+<br />
+
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
@@ -18,16 +28,17 @@
 
 | 作品名称 | 简介 | 技术栈 | 入口 |
 | :--- | :--- | :--- | :--- |
-| 🎄 **Christmas Starlight Tree** | 微信移动端 60fps 3D 粒子圣诞树，支持三色调切换、星空爱心变身、回忆星河与打字机情书 | `Three.js` `GLSL` `Vite` `TS` | [源码](https://github.com/l1hang/christmas-starlight-tree) · [在线体验](https://xmas.l1hang.top) |
-| 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA，防高架/0穿区校验、灵活临停与地图自由选点，一键投屏 CarPlay | `React` `TS` `Turf.js` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
-| 🚀 **More Coming Soon...** | 下一个脑洞正在酝酿中 | `AI` `WebGL` `Frontend` | 敬请期待 |
+| 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA：EdgeOne 边缘函数代理、地理围栏三道锁防高架、0 穿区自动化回归门禁，一键投屏 CarPlay | `React` `TS` `Turf.js` `EdgeOne` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
+| 🎄 **Christmas Starlight Tree** | 微信移动端 60fps GPU 粒子 3D 圣诞树：零海外 CDN 依赖，支持三色调平滑渐变、形态变身、合照星河与打字机情书 | `Three.js` `GLSL` `Vite` `TS` | [源码](https://github.com/l1hang/christmas-starlight-tree) · [在线体验](https://xmas.l1hang.top) |
 
 ---
 
-### 🛠️ 正在折腾的方向
-- 🌌 **WebGL / Three.js / GLSL Shader**：移动端高性能视觉特效与创意交互
-- 📱 **H5 浪漫互动体验**：面向微信等移动端的轻量化丝滑网页
-- 🧩 **现代前端工程化**：Vue3、TypeScript、微前端与实用小工具
+### 🛠️ 工程理念与技术深耕 · Engineering & Focus
+
+- 🧠 **AI 全栈与 Agent 工程化**：`Vue3 + NestJS BFF + FastAPI` 分层架构、混合检索 RAG（`pgvector + BM25 + Rerank`）、MCP 工具编排、Generative UI 与 Langfuse 可观测评测
+- 📐 **企业级规范化与契约驱动**：坚持架构与接口契约先行（Spec-Driven）、自动化 QA 回归门禁、无静默降级容错与全链路隐私安全规范
+- ⚡ **复杂前端架构与多端交付**：资深前端工程积淀，覆盖中后台微前端、高流畅度 SSE 流式交互、PWA 移动端体验与 Serverless 边缘零运维部署
+- ✨ **创意视觉与 3D 图形学**：`Three.js / WebGL / GLSL Shader` 移动端高性能渲染，保持技术人的浪漫与手感
 
 ---
 
