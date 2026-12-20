@@ -28,8 +28,11 @@
 
 | 作品名称 | 简介 | 技术栈 | 入口 |
 | :--- | :--- | :--- | :--- |
+| 🏥 **Med-Copilot Workbench** | 企业级智慧医疗嵌入式 AI Copilot + Generative UI 全栈工作台：多租户 `pgvector + BM25 + Rerank` 混合检索（18 题 Eval 拒答率 +80%）、MCP 工具闭环（ECharts 图表/工单落库）、PII 脱敏、老旧 HIS 悬浮嵌入与 6 容器一键编排 | `Vue 3.5` `NestJS` `FastAPI` `pgvector` `MCP` `Docker` | [源码 & 文档](https://github.com/l1hang/med-copilot-workbench) · [QA 评测报告](https://github.com/l1hang/med-copilot-workbench/blob/main/docs/QA_TEST_REPORT.md) |
 | 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA：EdgeOne 边缘函数代理、地理围栏三道锁防高架、0 穿区自动化回归门禁，一键投屏 CarPlay | `React` `TS` `Turf.js` `EdgeOne` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
 | 🎄 **Christmas Starlight Tree** | 微信移动端 60fps GPU 粒子 3D 圣诞树：零海外 CDN 依赖，支持三色调平滑渐变、形态变身、合照星河与打字机情书 | `Three.js` `GLSL` `Vite` `TS` | [源码](https://github.com/l1hang/christmas-starlight-tree) · [在线体验](https://xmas.l1hang.top) |
+
+> ⭐ 如果哪个项目刚好帮到了你或让你觉得有意思，欢迎点进对应仓库顺手点个 **Star** 支持一下，也欢迎提 Issue 一起交流！
 
 ---
 
