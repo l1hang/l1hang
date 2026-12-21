@@ -33,7 +33,7 @@
 | 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA：EdgeOne 边缘函数代理、地理围栏三道锁防高架、0 穿区自动化回归门禁，一键投屏 CarPlay | `React` `TS` `Turf.js` `EdgeOne` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
 | 🎄 **Christmas Starlight Tree** | 微信移动端 60fps GPU 粒子 3D 圣诞树：零海外 CDN 依赖，支持三色调平滑渐变、形态变身、合照星河与打字机情书 | `Three.js` `GLSL` `Vite` `TS` | [源码](https://github.com/l1hang/christmas-starlight-tree) · [在线体验](https://xmas.l1hang.top) |
 
-> ⭐ 如果哪个项目刚好帮到了你或让你觉得有意思，欢迎点进对应仓库顺手点个 **Star** 支持一下，也欢迎提 Issue 一起交流！
+> ⭐ 如果哪个项目刚好帮到了你或让你觉得有意思，欢迎点进对应仓库顺手点个 **Star** 支持一下，也欢迎提 Issue 一起交流，或去下方 **[🏮 赛博功德殿](https://merit.l1hang.top/?from=github)** 敲敲电子木鱼、随缘放一盏长明灯！
 
 ---
 
@@ -43,6 +43,26 @@
 - 📐 **企业级规范化与契约驱动**：坚持架构与接口契约先行（Spec-Driven）、自动化 QA 回归门禁、无静默降级容错与全链路隐私安全规范
 - ⚡ **复杂前端架构与多端交付**：资深前端工程积淀，覆盖中后台微前端、高流畅度 SSE 流式交互、PWA 移动端体验与 Serverless 边缘零运维部署
 - ✨ **创意视觉与 3D 图形学**：`Three.js / WebGL / GLSL Shader` 移动端高性能渲染，保持技术人的浪漫与手感
+
+---
+
+<div align="center">
+
+### 🏮 赛博功德殿 · 随缘请喝杯冰美式
+
+<sub>喜欢我的开源作品？欢迎来「赛博功德殿」敲敲电子木鱼、抽一支每日赛博灵签，也可以随缘 1 元放一盏专属长明灯、留名功德金榜并领取高清电子功德证书 ✨</sub>
+
+<br /><br />
+
+<a href="https://merit.l1hang.top/?from=github">
+  <img src="https://img.shields.io/badge/%F0%9F%8F%AE_%E8%BF%9B%E5%85%A5%E8%B5%9B%E5%8D%9A%E5%8A%9F%E5%BE%B7%E6%AE%BF-%E9%9A%8F%E7%BC%981%E5%85%83%E6%94%BE%E7%81%AF_%C2%B7_%E6%95%B2%E7%94%B5%E5%AD%90%E6%9C%A8%E9%B1%BC-F59E0B?style=for-the-badge&labelColor=0F1422" alt="进入赛博功德殿" />
+</a>
+&nbsp;
+<a href="https://github.com/l1hang/cyber-merit">
+  <img src="https://img.shields.io/badge/GitHub-%E5%8A%9F%E5%BE%B7%E6%AE%BF%E5%BC%80%E6%BA%90%E6%BA%90%E7%A0%81-1F2937?style=for-the-badge&logo=github&logoColor=FDE68A" alt="赛博功德殿开源源码" />
+</a>
+
+</div>
 
 ---
 
