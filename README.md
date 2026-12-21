@@ -29,6 +29,7 @@
 | 作品名称 | 简介 | 技术栈 | 入口 |
 | :--- | :--- | :--- | :--- |
 | 🏥 **Med-Copilot Workbench** | 企业级智慧医疗嵌入式 AI Copilot + Generative UI 全栈工作台：多租户 `pgvector + BM25 + Rerank` 混合检索（18 题 Eval 拒答率 +80%）、MCP 工具闭环（ECharts 图表/工单落库）、PII 脱敏、老旧 HIS 悬浮嵌入与 6 容器一键编排 | `Vue 3.5` `NestJS` `FastAPI` `pgvector` `MCP` `Docker` | [源码 & 文档](https://github.com/l1hang/med-copilot-workbench) · [QA 评测报告](https://github.com/l1hang/med-copilot-workbench/blob/main/docs/QA_TEST_REPORT.md) |
+| 📡 **Job Radar Copilot（AI 求职雷达）** | 100% 合规零封号风险的 Chrome / Edge 双端 MV3 侧边栏 AI 求职决策助手：整页只读初筛与 PUA 薪资解码、0ms 外包避坑规则、DeepSeek Structured Output 匹配评分与千岗千面招呼语、基于 `isTrusted` 被动事件感知的本地零侵入求职 CRM 漏斗 | `WXT` `Vue 3` `TS` `Tailwind v4` `MV3` `DeepSeek` | [源码 & 文档](https://github.com/l1hang/job-radar-copilot) · [QA 报告](https://github.com/l1hang/job-radar-copilot/blob/main/docs/QA_TEST_REPORT.md) |
 | 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA：EdgeOne 边缘函数代理、地理围栏三道锁防高架、0 穿区自动化回归门禁，一键投屏 CarPlay | `React` `TS` `Turf.js` `EdgeOne` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
 | 🎄 **Christmas Starlight Tree** | 微信移动端 60fps GPU 粒子 3D 圣诞树：零海外 CDN 依赖，支持三色调平滑渐变、形态变身、合照星河与打字机情书 | `Three.js` `GLSL` `Vite` `TS` | [源码](https://github.com/l1hang/christmas-starlight-tree) · [在线体验](https://xmas.l1hang.top) |
 
