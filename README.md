@@ -10,6 +10,7 @@
 
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
@@ -28,6 +29,7 @@
 
 | 作品名称 | 简介 | 技术栈 | 入口 |
 | :--- | :--- | :--- | :--- |
+| 🧩 **Agent Flow Studio** | 可视化 Multi-Agent 工作流编排与长程执行工作室：6 类强类型节点可视化表单编辑器、Kahn 拓扑静态 DAG 门禁、`DEMO / BYOK / LangGraph` 三引擎同协议（严禁静默降级）、SQLite Checkpoint 跨重启人工审批续跑、自定义入参试跑与 API/Webhook 调用代码生成 | `React 19` `Next.js` `@xyflow/react` `LangGraph` `FastAPI` `Zod` | [源码 & 文档](https://github.com/l1hang/agent-flow-studio) · [QA 报告](https://github.com/l1hang/agent-flow-studio/blob/main/docs/QA_TEST_REPORT.md) |
 | 🏥 **Med-Copilot Workbench** | 企业级智慧医疗嵌入式 AI Copilot + Generative UI 全栈工作台：多租户 `pgvector + BM25 + Rerank` 混合检索（18 题 Eval 拒答率 +80%）、MCP 工具闭环（ECharts 图表/工单落库）、PII 脱敏、老旧 HIS 悬浮嵌入与 6 容器一键编排 | `Vue 3.5` `NestJS` `FastAPI` `pgvector` `MCP` `Docker` | [源码 & 文档](https://github.com/l1hang/med-copilot-workbench) · [QA 评测报告](https://github.com/l1hang/med-copilot-workbench/blob/main/docs/QA_TEST_REPORT.md) |
 | 📡 **Job Radar Copilot（AI 求职雷达）** | 100% 合规零封号风险的 Chrome / Edge 双端 MV3 侧边栏 AI 求职决策助手：整页只读初筛与 PUA 薪资解码、0ms 外包避坑规则、DeepSeek Structured Output 匹配评分与千岗千面招呼语、基于 `isTrusted` 被动事件感知的本地零侵入求职 CRM 漏斗 | `WXT` `Vue 3` `TS` `Tailwind v4` `MV3` `DeepSeek` | [源码 & 文档](https://github.com/l1hang/job-radar-copilot) · [QA 报告](https://github.com/l1hang/job-radar-copilot/blob/main/docs/QA_TEST_REPORT.md) |
 | 🚗 **Limit-Free Nav（限行智停）** | 成都限行日边界智停联程导航 PWA：EdgeOne 边缘函数代理、地理围栏三道锁防高架、0 穿区自动化回归门禁，一键投屏 CarPlay | `React` `TS` `Turf.js` `EdgeOne` `AMap` | [源码](https://github.com/l1hang/limit-free-nav) · [在线体验](https://nav.l1hang.top) |
